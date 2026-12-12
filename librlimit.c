@@ -108,12 +108,10 @@ static const lrl_resource_t limits[] = {
 
 enum { LRL_OPT_EXIT = 1, LRL_OPT_DEBUG = 2 };
 
-void _init(void);
-
 static int lrl_setrlimit(int resource, char *rlim);
 static void lrl_error(int opt, char *msg);
 
-void _init(void) {
+static void lrl_init(void) {
   char *rlim;
   char *env_opt;
   int opt = LRL_OPT_EXIT;
@@ -130,6 +128,10 @@ void _init(void) {
     if (lrl_setrlimit(p->resource, rlim) < 0)
       lrl_error(opt, p->name);
   }
+}
+
+static void __attribute__((constructor)) lrl_constructor(void) {
+  lrl_init();
 }
 
 static int lrl_setrlimit(int resource, char *rlim) {
