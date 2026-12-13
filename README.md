@@ -1,12 +1,13 @@
 # librlimit
 
-librlimit: rlimit sandbox for any process
+librlimit: set rlimit restrictions for any process
 
 # DESCRIPTION
 
-librlimit sets up rlimit process restrictions for dynamically linked
-executables. The restrictions are enforced after the executable has
-loaded any shared libraries.
+librlimit sets rlimit process restrictions on dynamically
+linked executables. The restrictions are enforced using
+[`setrlimit(2)`](https://man7.org/linux/man-pages/man2/getrlimit.2.html)
+after the executable has loaded any shared libraries.
 
 The shell `ulimit` or daemontools `softlimit` apply to the process
 lifetime from fork() to exec(). The process will typically need to
@@ -57,15 +58,15 @@ abc
 
 LIBRLIMIT_OPT
 : set options for the library behaviour (default: 1)
-* 0: no options enabled
-* 1: exit with status 111 if setting rlimit fails
-* 2: enable debug
-* 3: exit on failure and debug enabled
+* 0: ignore setrlimit(2) errors
+* 1: exit with status 111 on setrlimit(2) errors
+* 2: warn on setrlimit(2) errors
+* 3: warn on setrlimit(2) errors and exit with status 111
 
 Supported resources are platform dependent. See `setrlimit(3)`.
 
 RLIMIT_AS
-: maximum size of process' virtual memory (address space)
+: maximum size of process virtual memory (address space)
 
 RLIMIT_CORE
 : maximum size of a core file
@@ -74,7 +75,7 @@ RLIMIT_CPU
 : limit in seconds on CPU time
 
 RLIMIT_DATA
-: maximum size of the process' data segment
+: maximum size of the process data segment
 
 RLIMIT_FSIZE
 : maximum file size in bytes
