@@ -66,6 +66,8 @@ LIBRLIMIT_OPT
 * 2: warn on setrlimit(2) errors
 * 3: warn on setrlimit(2) errors and exit with status 111
 
+## Resource Limits
+
 Supported resources are platform dependent. See `setrlimit(3)`.
 
 RLIMIT_AS
