@@ -6,12 +6,12 @@ librlimit: set rlimit restrictions for any process
 
 librlimit sets rlimit process restrictions on dynamically
 linked executables. The resource limits are enforced using
-[`setrlimit(2)`](https://man7.org/linux/man-pages/man2/getrlimit.2.html)
+[`setrlimit(2)`](https://man.iscode.ca/setrlimit.2)
 after the executable has loaded any shared libraries.
 
-The shell [`ulimit`](https://man7.org/linux/man-pages/man1/bash.1.html)
+The shell [`ulimit`](https://man.iscode.ca/bash.1#ulimit-hs-a)
 or daemontools
-[`softlimit(8)`](https://manpages.debian.org/unstable/daemontools/softlimit.8.en.html)
+[`softlimit(8)`](https://man.iscode.ca/softlimit.8)
 apply to the process lifetime from fork() to exec(). The process will
 typically need to perform operations like opening a file descriptor to
 linked libraries:
