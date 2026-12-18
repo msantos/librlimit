@@ -70,68 +70,68 @@ LIBRLIMIT_OPT
 
 Supported resources are platform dependent. See `setrlimit(3)`.
 
-RLIMIT_AS
+[RLIMIT_AS](https://man.iscode.ca/setrlimit.2#rlimit_as)
 : maximum size of process virtual memory (address space)
 
-RLIMIT_CORE
+[RLIMIT_CORE](https://man.iscode.ca/setrlimit.2#rlimit_core)
 : maximum size of a core file
 
-RLIMIT_CPU
+[RLIMIT_CPU](https://man.iscode.ca/setrlimit.2#rlimit_cpu)
 : limit in seconds on CPU time
 
-RLIMIT_DATA
+[RLIMIT_DATA](https://man.iscode.ca/setrlimit.2#rlimit_data)
 : maximum size of the process data segment
 
-RLIMIT_FSIZE
+[RLIMIT_FSIZE](https://man.iscode.ca/setrlimit.2#rlimit_fsize)
 : maximum file size in bytes
 
-RLIMIT_LOCKS
+[RLIMIT_LOCKS](https://man.iscode.ca/setrlimit.2#rlimit_locks)
 : limits the number of `flock(2)` locks and `fcntl(2)` leases
 
-RLIMIT_MEMLOCK
+[RLIMIT_MEMLOCK](https://man.iscode.ca/setrlimit.2#rlimit_memlock)
 : maximum number of bytes available to be locked into memory
 
-RLIMIT_MSGQUEUE
+[RLIMIT_MSGQUEUE](https://man.iscode.ca/setrlimit.2#rlimit_msgqueue)
 : maximum of bytes allocated for POSIX message queues
 
-RLIMIT_NICE
+[RLIMIT_NICE](https://man.iscode.ca/setrlimit.2#rlimit_nice)
 : limits priority of process
 
-RLIMIT_NOFILE
+[RLIMIT_NOFILE](https://man.iscode.ca/setrlimit.2#rlimit_nofile)
 : maximum number of file descriptors
 
-RLIMIT_NPROC
+[RLIMIT_NPROC](https://man.iscode.ca/setrlimit.2#rlimit_nproc)
 : maximum number of processes
 
-RLIMIT_RSS
+[RLIMIT_RSS](https://man.iscode.ca/setrlimit.2#rlimit_rss)
 : maximum number of bytes for a process resident set size
 
-RLIMIT_RTPRIO
+[RLIMIT_RTPRIO](https://man.iscode.ca/setrlimit.2#rlimit_rtprio)
 : maximum real-time priority of process
 
-RLIMIT_RTTIME
+[RLIMIT_RTTIME](https://man.iscode.ca/setrlimit.2#rlimit_rttime)
 : limit in microseconds for real-time scheduled CPU time
 
-RLIMIT_SIGPENDING
+[RLIMIT_SIGPENDING](https://man.iscode.ca/setrlimit.2#rlimit_sigpending)
 : maximum number of queued signals
 
-RLIMIT_STACK
+[RLIMIT_STACK](https://man.iscode.ca/setrlimit.2#rlimit_stack)
 : maximum size of process stack
 
-RLIMIT_SBSIZE
+[RLIMIT_SBSIZE](https://man.iscode.ca/freebsd/setrlimit.2#rlimit_sbsize)
 : maximum size of all socket buffers (FreeBSD)
 
-RLIMIT_VMEM
+[RLIMIT_VMEM](https://man.iscode.ca/freebsd/setrlimit.2#rlimit_vmem)
 : virtual process size (incl. mmap) (equivalent to RLIMIT_AS) (FreeBSD)
 
-RLIMIT_NPTS
+[RLIMIT_NPTS](https://man.iscode.ca/freebsd/setrlimit.2#rlimit_npts)
 : pseudo-terminals (FreeBSD)
 
-RLIMIT_SWAP
+[RLIMIT_SWAP](https://man.iscode.ca/freebsd/setrlimit.2#rlimit_swap)
 : swap used (FreeBSD)
 
-RLIMIT_KQUEUES
+[RLIMIT_KQUEUES](https://man.iscode.ca/freebsd/setrlimit.2#rlimit_kqueues)
 : kqueues allocated (FreeBSD)
 
-RLIMIT_UMTXP
+[RLIMIT_UMTXP](https://man.iscode.ca/freebsd/setrlimit.2#rlimit_umtxp)
 : process-shared umtx (FreeBSD)
